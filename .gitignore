@@ -23,3 +23,6 @@ __pycache__/
 # OS / editor
 .DS_Store
 *.swp
+
+# Fireworks API key
+.env
