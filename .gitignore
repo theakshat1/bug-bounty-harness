@@ -26,3 +26,6 @@ __pycache__/
 
 # Fireworks API key
 .env
+
+# Fireworks training run state and logs
+fireworks-training-runs/
